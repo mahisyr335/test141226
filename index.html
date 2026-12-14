@@ -1,11 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Тестовая шапка</title>
+  <style>
+    :root {
+      --header-bg: #ffffff;
+      --text-color: #1f2937;
+      --accent-color: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border-color: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f3f4f6;
+      color: var(--text-color);
+    }
+
+    .header {
+      background-color: var(--header-bg);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .header__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-color);
+      text-decoration: none;
+    }
+
+    .nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav__link {
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.2s ease;
+    }
+
+    .nav__link:hover {
+      color: var(--accent-color);
+    }
+
+    .btn {
+      padding: 10px 18px;
+      background-color: var(--accent-color);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    @media screen and (max-width: 768px) {
+      .header__inner {
+        flex-wrap: wrap;
+      }
+
+      .nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+        padding-top: 8px;
+        border-top: 1px solid var(--border-color);
+      }
+    }
+  </style>
 </head>
 <body>
-  
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="logo">MySite</a>
+
+      <nav class="nav">
+        <a href="#" class="nav__link">Главная</a>
+        <a href="#" class="nav__link">Услуги</a>
+        <a href="#" class="nav__link">О нас</a>
+        <a href="#" class="nav__link">Контакты</a>
+      </nav>
+
+      <a href="#" class="btn">Связаться</a>
+    </div>
+  </header>
 </body>
 </html>
